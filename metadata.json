@@ -1,0 +1,6 @@
+{
+  "name": "Talent Academy Management System",
+  "description": "Comprehensive school and academy management platform for Talent Academy featuring secure Gmail OTP authentication, daily academy summary, automated pending fees, attendance tracking, WhatsApp notifications, and automated database backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

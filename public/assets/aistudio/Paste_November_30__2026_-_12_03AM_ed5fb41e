@@ -1,0 +1,960 @@
+MASTER PROMPT — TALENT ACADEMY MANAGEMENT SYSTEM
+
+Complete Existing Application Upgrade, Secure Gmail OTP Authentication, Daily Academy Summary, Pending Fees, Premium UI & Production-Ready Backend
+
+1. CRITICAL PROJECT INSTRUCTIONS
+
+I already have an existing School and Academy Management System built using Google AI Studio.
+
+Your task is to UPGRADE, IMPROVE, REPAIR, and ENHANCE my existing application.
+
+STRICT RULES:
+
+* Do NOT create a completely new application.
+* Do NOT delete existing working features.
+* Do NOT delete or damage existing student records.
+* Do NOT reset or replace the existing database.
+* Inspect the complete existing project, architecture, database and backend before making changes.
+* Create and verify a complete backup before modifying the database.
+* Reuse existing architecture wherever possible.
+* Preserve all existing working functionality.
+* Implement every new feature without breaking existing functionality.
+
+Academy Name: TALENT ACADEMY
+
+2. PREMIUM NATURAL MULTI-COLOR UI THEME
+
+Completely improve the visual appearance of the entire existing website.
+
+The current interface uses too much light yellow and light green. I want a premium, natural, beautiful multi-color design.
+
+Use a coordinated combination of:
+
+* Soft Sage Green
+* Warm Cream
+* Elegant White
+* Light Sky Blue
+* Subtle Pastel Yellow
+* Soft Natural Grey
+* Complementary premium accent colors.
+
+Design requirements:
+
+* Beautiful natural multi-color backgrounds.
+* Different complementary colors for different dashboard cards.
+* Elegant gradients.
+* Soft shadows.
+* Modern rounded cards.
+* Professional icons.
+* Smooth animations.
+* Clean typography.
+* Excellent readability.
+* Premium buttons and navigation.
+* Attractive tables and forms.
+* Consistent color combinations throughout the application.
+
+Do NOT make the entire website one flat color.
+
+The complete website, including Login, Dashboard, Sidebar, Daily Summary, Attendance, Students, Fees, Pending Fees, Financial Summary and all other sections, must follow the same premium design system.
+
+Make the entire application fully responsive on mobile, tablet and desktop.
+
+3. MAIN DASHBOARD
+
+Preserve the existing dashboard structure.
+
+Show only these four main summary boxes:
+
+1. Total Classes
+2. Total Students
+3. Today’s Present Students
+4. Today’s Absent Students
+
+Do NOT show Total Sales or Lifetime Sales on the main dashboard.
+
+Add:
+
+* Clearly visible New Admission shortcut.
+* Attractive class-wise summary cards.
+* Total students.
+* Present today.
+* Absent today.
+* Quick navigation to important sections.
+
+Class list:
+
+* PG
+* Prep
+* Nursery
+* Class 1
+* Class 2
+* Class 3
+* Class 4
+* Class 5
+* Class 6
+* Class 7
+* Class 8
+* Class 9
+* Class 10
+* Pre 9
+* First Year
+* Second Year
+
+Clicking any class card must open its complete student list and attendance information.
+
+Add a small ASK AI robot icon near the bottom of the Home Dashboard.
+
+4. SECURE GMAIL LOGIN SYSTEM — MAIN WEBSITE
+
+Create a professional and secure login screen that appears before accessing the website.
+
+Login screen must contain:
+
+* Gmail Address
+* Website Password
+* Next Button
+
+AUTHORIZED GMAIL:
+
+Jamalemustafa414@gmail.com
+
+STRICT AUTHENTICATION RULES:
+
+1. Only the authorized Gmail address configured by the administrator is allowed.
+2. No other Gmail address must be allowed to access the website.
+3. The user enters the authorized Gmail and the separate website login password.
+4. After clicking Next, verify the credentials through the secure backend.
+5. If credentials are correct, generate a new OTP.
+6. Send that OTP only to the authorized Gmail address.
+7. Display a separate OTP verification screen.
+8. The website must open only after successful OTP verification.
+9. Incorrect OTP must not grant access.
+10. Expired OTP must not grant access.
+11. Each login attempt requiring verification must generate a new OTP.
+12. Previous OTPs must become invalid when a new OTP is issued.
+13. OTP must be single-use.
+14. Apply OTP expiration, resend limits and attempt limits.
+15. Never send OTPs to other Gmail addresses.
+16. Never bypass authentication through frontend navigation or direct API requests.
+
+SECURITY:
+
+* Use a secure backend email-delivery service.
+* Use SMTP or another reliable email provider.
+* Keep email credentials and secrets in backend environment variables.
+* Never expose passwords, email credentials or OTP secrets in frontend code.
+* Hash website passwords securely.
+* Use secure session management.
+* Use rate limiting.
+* Protect all backend routes.
+* Configure HTTPS.
+* Provide secure logout.
+
+IMPORTANT:
+
+The authorized Gmail address is an allowlisted login identity, not a reason to hardcode Gmail account passwords in application source code.
+
+Configure the website login password separately and securely through the backend.
+
+5. NEW ADMISSION SYSTEM
+
+Preserve the existing New Admission functionality.
+
+Admission form fields:
+
+* Student Full Name
+* Father’s Name
+* Mother’s Name
+* Parent Contact Number
+* Class Selection
+* Admission Date
+* Admission Fee / Initial Amount Received
+
+After saving:
+
+* Save the student in the central database.
+* Generate a unique Student ID.
+* Display the student in the selected class.
+* Add the student to the attendance register.
+* Update dashboard statistics.
+* Make the student available in Student Management.
+* Record the actual admission amount received.
+* Include the admission record in the correct date’s Daily Summary.
+* Prevent duplicate student records.
+
+Do not count unpaid amounts as collected money.
+
+6. ATTENDANCE MANAGEMENT
+
+Create a complete class-wise attendance system.
+
+When a class is selected, display all registered students.
+
+Display:
+
+* Student Name
+* Student ID
+* Attendance Status
+
+Attendance codes:
+
+* P = PRESENT
+* A = ABSENT
+* NOT MARKED = Attendance not entered yet.
+
+Requirements:
+
+* Clicking P or A must immediately save attendance to the central database.
+* Update dashboard statistics.
+* Update class-wise statistics.
+* Update absent student records.
+* Update attendance history.
+* Update Daily Summary.
+* Update ASK AI results.
+* Allow authorized attendance corrections.
+* Maintain only one attendance record per student per date.
+
+Never create duplicate attendance records.
+
+7. ATTENDANCE HISTORY
+
+Create a permanent Attendance History section.
+
+Features:
+
+* Select previous dates.
+* View class-wise attendance.
+* View Present students.
+* View Absent students.
+* View Not Marked students.
+* View total attendance.
+* Search for individual students.
+* View daily attendance reports.
+
+All historical records must remain available after refresh, logout and browser closure.
+
+8. ABSENT STUDENTS & WHATSAPP NOTIFICATIONS
+
+Create a separate Absent Students section.
+
+Require administrator authentication before opening it.
+
+Display:
+
+* Student Name
+* Class
+* Parent Name
+* Parent WhatsApp Number
+* Attendance Date
+* Attendance Status
+
+Allow administrators to:
+
+* Select individual absent students.
+* Select all absent students.
+* View selected student count.
+* Write one English message.
+* Send individual messages to selected parents.
+
+Default message:
+
+“Dear Parent, your child was marked absent today at Talent Academy. Kindly let us know the reason for absence. Thank you.”
+
+WHATSAPP INTEGRATION:
+
+* Use official Meta WhatsApp Business Cloud API.
+* Send messages through a secure backend.
+* Never expose API tokens in frontend code.
+* Store API credentials in secure environment variables.
+* Validate phone numbers.
+* Follow Meta messaging policies and parent consent requirements.
+* Use approved templates when required.
+* Display Sent, Delivered or Failed status when available.
+* Prevent accidental duplicate messages.
+* Allow safe retries for failed messages.
+* Send individual messages, not group messages.
+
+If the WhatsApp API is not configured, display a proper setup screen. Never show fake message-sent confirmations.
+
+9. FEE MANAGEMENT
+
+Create a complete Fee Management system.
+
+Include:
+
+* Student Fee Records
+* Monthly Fee
+* Fee Submission
+* Paid Fees
+* Pending Fees
+* Payment Date
+* Payment History
+* Student-wise Fee History
+* Monthly Fee Records
+* Fee Due Dates
+
+Every payment must be saved in the central database.
+
+Requirements:
+
+* Prevent duplicate payment records.
+* Record actual amounts received.
+* Maintain payment history.
+* Update pending balances after every payment.
+* Support partial payments where applicable.
+* Keep all fee records synchronized with Daily Summary and Financial Summary.
+
+10. NEW PENDING FEES SECTION — VERY IMPORTANT
+
+Create a separate, clearly visible section named:
+
+PENDING FEES
+
+This section must automatically identify students whose monthly fees have become overdue.
+
+OVERDUE RULE:
+
+* Every student must have a defined monthly fee due date.
+* The default monthly fee deadline is the 30th day of the month, unless the administrator configures a different due date.
+* When the 30th passes and the student’s monthly fee remains unpaid, automatically classify the outstanding fee as PENDING.
+* On the next applicable date, the student must automatically appear in the Pending Fees section.
+* Do not manually add students to this section.
+* Do not display students whose fees have already been fully paid for that month.
+
+DISPLAY THE FOLLOWING INFORMATION:
+
+* Student Name
+* Student ID
+* Class
+* Father’s Name
+* Parent Contact Number
+* Monthly Fee Amount
+* Amount Paid
+* Remaining Amount
+* Fee Month
+* Due Date
+* Payment Status
+
+PENDING FEES FEATURES:
+
+1. Automatically identify overdue students.
+2. Display all students with outstanding fees.
+3. Search students by name.
+4. Filter by class.
+5. Filter by fee month.
+6. Show total pending students.
+7. Show total outstanding fee amount.
+8. Open individual student fee history.
+9. Record payments from the Pending Fees section.
+10. Automatically remove fully paid students from the current pending list.
+11. Keep their previous payment and overdue history permanently.
+12. Update the Pending Fees section immediately after a payment.
+13. Support partial payments and recalculate the remaining balance.
+14. Prevent duplicate payment entries.
+
+IMPORTANT:
+
+Use actual database payment records and the Asia/Karachi timezone.
+
+Never treat an unpaid fee as received money.
+
+Never create fake pending fee statistics.
+
+If a fee is not yet due, it must not be marked overdue.
+
+11. FINANCIAL SUMMARY — PASSWORD PROTECTED
+
+Create a separate Financial Summary section.
+
+Keep it locked by default.
+
+Require the administrator’s secure Lock Key before opening it.
+
+After authentication, display:
+
+* Lifetime Total Sales
+* Today’s Sales
+* Daily Sales History
+* Total Fees Collected
+* Total Admission Amount Collected
+* Pending Fees
+* Student-wise Fee History
+* Monthly Reports
+
+SECURITY:
+
+* Verify the Lock Key through the backend.
+* Never hardcode the password in frontend code.
+* Store the password securely using appropriate hashing.
+* Protect all financial API endpoints.
+* Automatically lock the section after logout or inactivity.
+* Require authentication again when reopening it.
+* Never display financial information to unauthorized users.
+
+Configure the Lock Key securely after deployment.
+
+12. TODAY’S SALES
+
+Calculate Today’s Sales using actual payments received today.
+
+Include actual fee and admission payments received today, with clear separation between the two categories.
+
+Use Asia/Karachi timezone.
+
+Do NOT include pending fees or unpaid amounts in collected sales.
+
+Do NOT show Today’s Sales or Lifetime Sales on the main dashboard.
+
+Show financial figures only inside the protected Financial Summary and the separately authenticated Daily Summary.
+
+13. DAILY SUMMARY — COMPLETE UPGRADE
+
+This is one of the most important sections of the application.
+
+Create a beautiful, professional Daily Academy Summary with a premium natural multi-color design.
+
+The design must follow the existing Daily Summary reference layout, including:
+
+* Daily Summary heading at the top.
+* Academy name and selected date.
+* Date Picker near the top-right.
+* Export Daily Report option.
+* Colorful summary boxes.
+* Class-wise Attendance Overview below the summary boxes.
+* Separate class-wise history cards.
+
+A. SECURE ACCESS TO DAILY SUMMARY
+
+Daily Summary must remain locked by default.
+
+Before opening Daily Summary, require:
+
+1. Authorized Gmail Address.
+2. Website Login Password.
+3. Next Button.
+4. New OTP sent only to the authorized Gmail address.
+5. OTP Verification.
+
+Use the same authorized Gmail identity and website login password as the main login system.
+
+Generate and verify a fresh OTP for Daily Summary authentication.
+
+Only after successful verification should Daily Summary open.
+
+Do not allow unauthorized users to access Daily Summary through direct URLs or backend API requests.
+
+Financial information inside Daily Summary must also be protected by backend authorization.
+
+B. DATE PICKER — VERY IMPORTANT
+
+At the top of Daily Academy Summary, display a prominent Date Picker.
+
+Default date: Today’s date according to Asia/Karachi timezone.
+
+The administrator must be able to select any previous date.
+
+When the date changes:
+
+* Fetch records for that exact selected date.
+* Display only that date’s admissions.
+* Display only that date’s attendance.
+* Display only that date’s Present students.
+* Display only that date’s Absent students.
+* Display only that date’s Not Marked students.
+* Display the actual money collected on that date.
+* Update all class-wise statistics.
+* Update all related history views.
+
+IMPORTANT:
+
+If the administrator selects November 15, the summary must display November 15 data only.
+
+Do not mix records from November 14, November 16 or other dates.
+
+Do not show current attendance when an old date is selected.
+
+The selected date must be clearly visible above the summary.
+
+C. DAILY SUMMARY BOXES
+
+Create beautiful, colorful, individual summary cards.
+
+Display these boxes:
+
+1. Admissions Today / Admissions on Selected Date
+2. Total Present
+3. Total Absent
+4. Not Marked Yet
+5. Total Admission Amount Collected
+6. Total Fees Collected
+7. Total Amount Received on Selected Date
+
+Financial figures must only be accessible after successful Daily Summary authentication.
+
+All values must come from actual database records.
+
+Do not display fake or hardcoded statistics.
+
+D. CLASS-WISE SUMMARY BOXES
+
+Below the top summary cards, create separate attractive boxes for every class.
+
+Classes:
+
+* PG
+* Prep
+* Nursery
+* Class 1
+* Class 2
+* Class 3
+* Class 4
+* Class 5
+* Class 6
+* Class 7
+* Class 8
+* Class 9
+* Class 10
+* Pre 9
+* First Year
+* Second Year
+
+Every class box must show:
+
+* Class Name
+* Total Students
+* Present (P)
+* Absent (A)
+* Not Marked
+* Admissions on Selected Date
+
+Use different complementary natural colors for the class cards.
+
+E. CLICKABLE CLASS-WISE HISTORY
+
+Every class box must be clickable.
+
+When the administrator clicks a class box, open a detailed history screen for that class.
+
+Display:
+
+* Student Full Name
+* Student ID
+* Father’s Name
+* Admission Date
+* Attendance Status on Selected Date
+* Previous Attendance History
+* Fee History where authorized.
+
+The administrator must be able to investigate previous student records.
+
+Example:
+
+If the administrator wants to know whether a student was present or absent in November, they should be able to select the relevant date and view that student’s actual historical attendance.
+
+Allow viewing previous months and dates.
+
+The history must be retrieved from the actual central database.
+
+Never invent historical information.
+
+Never replace old attendance records with today’s attendance.
+
+F. DAILY ADMISSION AND COLLECTION HISTORY
+
+Show all students admitted on the selected date.
+
+Display:
+
+* Student Name
+* Class
+* Admission Date
+* Admission Amount Received
+* Payment Status
+
+Calculate the actual amount received on that date.
+
+If no money was received, show zero.
+
+Do not count unpaid admission amounts as collected money.
+
+G. DAILY SUMMARY EXPORT
+
+Add an Export Daily Report option.
+
+Allow the administrator to export the selected date’s actual records.
+
+Include:
+
+* Admissions
+* Present Students
+* Absent Students
+* Not Marked Students
+* Class-wise Attendance
+* Actual Collections
+
+Export only records belonging to the selected date.
+
+14. ASK AI — DASHBOARD ROBOT ASSISTANT
+
+Add a small, beautiful AI Robot icon near the bottom of the Home Dashboard.
+
+Name: ASK AI
+
+When clicked, open a modern mini-screen.
+
+It must perform only these two functions.
+
+FUNCTION 1 — FIND A STUDENT
+
+Allow entry of:
+
+* Student Full Name
+* Father’s Name, if needed.
+
+Search actual student records in the central database.
+
+If multiple students have similar names, ask the administrator to select the correct student.
+
+FUNCTION 2 — CHECK TODAY’S ATTENDANCE
+
+After identifying the student, retrieve the actual attendance record for today’s date.
+
+Display:
+
+* P = PRESENT
+* A = ABSENT
+* NOT MARKED = Attendance not entered yet.
+
+Example:
+
+“Ahmed Sarfaraz is PRESENT today.”
+
+“Ahmed Sarfaraz is ABSENT today.”
+
+“Today’s attendance has not been marked for Ahmed Sarfaraz yet.”
+
+RULES:
+
+* Always use actual central database records.
+* Never invent attendance.
+* Never guess.
+* Never use old attendance as today’s attendance.
+* Use Asia/Karachi timezone.
+* Do not modify student records.
+* Do not mark attendance automatically.
+* Do not provide unrelated AI services.
+* Always retrieve the latest saved attendance data.
+
+15. STUDENT MANAGEMENT
+
+Create a complete Student Management section.
+
+Include:
+
+* All Students
+* Search Students
+* Filter by Class
+* Student Profiles
+* Edit Student Information
+* Parent Contact Details
+* Admission Date
+* Attendance History
+* Fee History
+* Student ID
+
+All information must come from the central database.
+
+16. STRONG BACKEND & CENTRAL DATABASE
+
+This is one of the MOST IMPORTANT requirements.
+
+Build a reliable, secure and properly structured backend.
+
+Use ONE centralized persistent database as the single source of truth.
+
+Synchronize:
+
+* Dashboard
+* Classes
+* Students
+* New Admissions
+* Attendance
+* Absent Students
+* Attendance History
+* Fee Management
+* Pending Fees
+* Daily Summary
+* Financial Summary
+* Reports
+* ASK AI
+
+DATA PROTECTION:
+
+* Never delete existing student records.
+* Never lose records after refresh.
+* Never lose records after logout.
+* Never lose records after browser closure.
+* Use proper database persistence.
+* Use unique Student IDs.
+* Use consistent Class IDs.
+* Prevent duplicate students.
+* Prevent duplicate attendance.
+* Prevent duplicate payments.
+* Validate database operations.
+* Handle errors safely.
+* Use proper database relationships.
+* Use transactions for financial operations where appropriate.
+
+All pages must retrieve their information from the same central database.
+
+17. AUTOMATIC BACKUP AND RECOVERY
+
+Implement:
+
+* Daily database backups.
+* Weekly database backups.
+* Secure backup downloads.
+* Safe database restoration.
+* Backup integrity verification.
+* Separate backup storage.
+* Restoration confirmation.
+* Recovery testing.
+
+Never overwrite existing records during restoration without explicit administrator confirmation.
+
+Do not claim backups are working until actual backup and restore operations have been tested.
+
+18. AUTHENTICATION AND AUTHORIZATION
+
+Implement strong administrator authentication.
+
+Requirements:
+
+* Gmail allowlisting.
+* Secure website password verification.
+* Email OTP verification.
+* OTP expiration.
+* Single-use OTP.
+* Login rate limiting.
+* Secure sessions.
+* Role-based permissions where appropriate.
+* Backend authorization.
+* Protected financial endpoints.
+* Protected Daily Summary.
+* Protected Pending Fees where sensitive records are exposed.
+* Audit logs for important operations.
+
+Never rely only on frontend restrictions.
+
+19. DATA SYNCHRONIZATION
+
+Every page must display the same actual information from the same database.
+
+Example:
+
+If 10 students are absent on the selected date:
+
+* Dashboard must show the correct current-day number.
+* Absent Students must show the same 10 students.
+* Daily Summary must show the same 10 students for that date.
+* Class-wise Summary must show the correct distribution.
+* Attendance History must reflect the saved records.
+* ASK AI must return the latest attendance.
+
+If a student changes from A to P:
+
+All relevant sections must update automatically.
+
+Pending Fees must also synchronize with actual payment records.
+
+If a student pays the outstanding amount, update their pending status immediately.
+
+Do not maintain separate conflicting copies of the same data.
+
+20. REPORTS AND EXPORTS
+
+Include:
+
+* Student List Export
+* Attendance Export
+* Fee Records Export
+* Pending Fees Export
+* Daily Attendance Reports
+* Daily Summary Export
+* Monthly Reports
+* Excel Export
+* Secure Database Backup and Restore
+
+Only export actual database records.
+
+Protect sensitive exports with appropriate authorization.
+
+21. PRODUCTION-READY PUBLISHING & FINAL SECURITY REQUIREMENTS
+
+The application must be prepared for real-world production deployment.
+
+FRONTEND:
+
+* Premium responsive design.
+* Consistent natural multi-color theme.
+* No broken buttons.
+* No empty sections.
+* No overlapping elements.
+* No navigation errors.
+* Smooth loading.
+* Proper error messages.
+* Professional login and OTP screens.
+* Attractive Daily Summary and Pending Fees screens.
+
+BACKEND:
+
+* Secure server-side authentication.
+* Secure authorization.
+* HTTPS.
+* Secure session management.
+* Password hashing.
+* OTP security.
+* Rate limiting.
+* Input validation.
+* Protection against SQL injection, XSS and CSRF where applicable.
+* Secure environment variables.
+* No exposed API credentials.
+* No exposed database passwords.
+
+DATABASE:
+
+* Persistent centralized database.
+* Correct database relationships.
+* Unique records.
+* No duplicate payments.
+* No duplicate attendance.
+* Automatic backups.
+* Verified recovery.
+* Existing records preserved.
+
+DEPLOYMENT:
+
+* Configure production backend.
+* Configure production database.
+* Configure authorized Gmail.
+* Configure secure email delivery.
+* Configure WhatsApp Cloud API if required.
+* Configure environment variables.
+* Configure HTTPS.
+* Verify production URLs.
+* Verify API endpoints.
+* Never use development credentials in production.
+
+22. FINAL TESTING AND QUALITY CHECK
+
+Before publishing, perform real tests.
+
+Test the following:
+
+1. Main Gmail login.
+2. Website password verification.
+3. OTP delivery to the authorized Gmail only.
+4. Different OTP generation on new login attempts.
+5. Expired OTP handling.
+6. Incorrect OTP handling.
+7. Unauthorized Gmail rejection.
+8. Daily Summary authentication.
+9. Daily Summary date selection.
+10. Correct single-date admissions.
+11. Correct Present count.
+12. Correct Absent count.
+13. Correct Not Marked count.
+14. Class-wise summary boxes.
+15. Class-wise historical records.
+16. Admission amount calculations.
+17. Fee collection calculations.
+18. Pending Fees after the due date.
+19. Removal from Pending Fees after full payment.
+20. Partial payment calculations.
+21. Student admission.
+22. Student profile updates.
+23. Attendance updates.
+24. ASK AI attendance verification.
+25. Financial Summary authentication.
+26. WhatsApp setup and message status.
+27. Database backup.
+28. Database restoration.
+29. Data persistence after refresh.
+30. Data persistence after logout.
+31. Unauthorized backend access attempts.
+32. Mobile responsiveness.
+33. Desktop responsiveness.
+34. Existing features and existing records.
+
+Do not declare any feature complete until its actual functionality has been implemented and tested.
+
+23. FINAL IMPLEMENTATION INSTRUCTIONS
+
+Before making changes:
+
+1. Inspect the complete existing application.
+2. Inspect the existing database and backend.
+3. Identify all existing working features.
+4. Create a complete verified backup.
+5. Prepare a safe implementation plan.
+
+Then implement changes in careful phases.
+
+Recommended phases:
+
+PHASE 1: Existing project inspection and backup.
+
+PHASE 2: Premium natural multi-color frontend upgrade.
+
+PHASE 3: Secure Gmail and OTP authentication.
+
+PHASE 4: Daily Summary authentication and date filtering.
+
+PHASE 5: Class-wise Daily Summary and historical records.
+
+PHASE 6: Pending Fees automation and payment synchronization.
+
+PHASE 7: Backend and central database improvements.
+
+PHASE 8: WhatsApp and ASK AI integration.
+
+PHASE 9: Reports, backups and exports.
+
+PHASE 10: Complete testing and production deployment.
+
+If a feature requires an external API, email provider, paid service, secret credential or deployment configuration, clearly explain what is required.
+
+Do not create fake functionality.
+
+Do not create fake records.
+
+Do not create fake statistics.
+
+Do not create buttons that do nothing.
+
+Do not remove existing working functionality.
+
+Do not claim the application is production-ready merely because the frontend builds successfully.
+
+FINAL GOAL
+
+Transform the existing TALENT ACADEMY application into a premium, beautiful, natural multi-color, secure and production-ready Academy Management System.
+
+The final application must include:
+
+* Secure Gmail and OTP login.
+* Protected Daily Summary.
+* Date-wise Academy Summary.
+* Class-wise attendance and historical records.
+* Automatic Pending Fees management.
+* Complete Fee Management.
+* Protected Financial Summary.
+* Secure WhatsApp integration.
+* ASK AI Robot Assistant.
+* Strong persistent central database.
+* Automatic backups and recovery.
+* Complete data synchronization.
+* Professional responsive frontend.
+* Strong secure backend.
+
+MOST IMPORTANT: Preserve the existing application, existing database, existing students and all working features. Upgrade the existing system carefully. Never destroy existing data while implementing new functionality.
